@@ -1,0 +1,6 @@
+{
+  "/api/excel/read/route": "app/api/excel/read/route.js",
+  "/api/students/route": "app/api/students/route.js",
+  "/api/attendance/route": "app/api/attendance/route.js",
+  "/page": "app/page.js"
+}
